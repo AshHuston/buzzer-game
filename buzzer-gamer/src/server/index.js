@@ -94,7 +94,7 @@ io.on('connection', (socket) => {
     console.log(`Changed answer to: ${answer}`)
     io.to(gameCode).emit('setActiveAnswer', { answer })
   })
-  
+
   socket.on('disconnect', () => {
     console.log('Disconnected:', socket.id)
 
@@ -143,5 +143,10 @@ io.on('connection', (socket) => {
 
   socket.on('showRound2', ({gameCode, isRound2}) =>{
     io.to(gameCode).emit('applyRound2Mode', isRound2)
+  })
+
+  socket.on('showRules', ({gameCode, displayRules}) =>{
+    io.to(gameCode).emit('displayRules', displayRules)
+    console.log("clicked rules")
   })
 })

@@ -63,6 +63,14 @@
       class="lightbox-image"
     ></wa-qr-code>
   </div>
+  <wa-dialog
+    label="Rules"
+    light-dismiss
+    :open="showRules"
+    style="--width: 100vw; font-size: large;"
+  >
+    <p v-for="line in rules">- {{ line }}</p>
+  </wa-dialog>
 </template>
 
 <script setup>
@@ -71,6 +79,16 @@ import { io } from 'socket.io-client'
 import { onMounted, ref, computed, onBeforeUnmount } from 'vue';
 import { useRoute } from 'vue-router'
 import game from '@/assets/icsHolidayGame.json'
+
+const rules = [
+    "Your table is your team. Decide a name. Use that name when you join the game. Minimum one buzzer.",
+    "If your team buzzes, you will be required to answer if earlier teams do not answer correctly.",
+    "If you answer wrong, you will lose points equal to the question value.",
+    "\"STEALABLE\" questions can be stolen if you give a more precise answer.",
+    "Original answerer will not lose points if they were still right",
+    "Stealable questions may have a hint as to what precision I am looking for.",
+    "Questions in round 2 are worth double the points that round 1 is.",
+]
 
 const route = useRoute()
 
@@ -81,11 +99,13 @@ const gameCode = ref(gameCodeQuery.value ? gameCodeQuery.value.toUpperCase() : '
 const isTeamMode = ref(false)
 const qrCodeZoom = ref(false)
 const showRound2 = ref(false)
+const showRules = ref(false)
 
-isTeamMode.value = false
-showRound2.value = false
+isTeamMode.value = false;
+showRound2.value = false;
+showRules.value = false;
 
-const teams = ref([])
+const teams = ref([]);
 
 const socket = io();
 
@@ -97,7 +117,9 @@ socket.on('buzzReset', () => {buzzList.value = []})
 socket.on("playersUpdated", (playerList) => {players.value = playerList})
 socket.on("teamsUpdated", (teamsList) => {teams.value = teamsList})
 socket.on("applyScoreboardMode", (setToTeamMode) => {isTeamMode.value = setToTeamMode})
-socket.on("applyRound2Mode", (isRound2) => {showRound2.value = isRound2; console.log(isRound2)})
+socket.on("applyRound2Mode", (isRound2) => {showRound2.value = isRound2;})
+socket.on("displayRules", (displayRules) => {showRules.value = displayRules;})
+
 
 function onAnswerChange(answer){
   socket.emit('changeActiveAnswer', { answer: answer, gameCode: gameCode.value })

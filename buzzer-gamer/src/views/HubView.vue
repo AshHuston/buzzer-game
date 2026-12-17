@@ -78,6 +78,10 @@ function setRound(isRound2) {
     socket.emit('showRound2', {gameCode: gameCode.value, isRound2})
 }
 
+function showRules(displayRules) {
+    socket.emit('showRules', {gameCode: gameCode.value, displayRules})
+}
+
 </script>
 
 <template>
@@ -91,6 +95,7 @@ function setRound(isRound2) {
         </div>
         <div class="wa-cluster">
             <wa-button @click="resetBuzzers" style="width: 60%; margin: auto">RESET BUZZERS</wa-button>
+            <wa-checkbox @change="showRules($event.target.checked)">Show Rules</wa-checkbox>
             <wa-checkbox @change="setRound($event.target.checked)">Round 2</wa-checkbox>
             <wa-checkbox :checked="isTeamMode" @change="setScoreboardMode($event.target.checked)">Team mode</wa-checkbox>
         </div>
