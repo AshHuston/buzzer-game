@@ -74,6 +74,10 @@ function setScoreboardMode(e){
     socket.emit('setScoreboardMode', {gameCode: gameCode.value, isTeamsMode: e})
 }
 
+function setRound(isRound2) {
+    socket.emit('showRound2', {gameCode: gameCode.value, isRound2})
+}
+
 </script>
 
 <template>
@@ -87,6 +91,7 @@ function setScoreboardMode(e){
         </div>
         <div class="wa-cluster">
             <wa-button @click="resetBuzzers" style="width: 60%; margin: auto">RESET BUZZERS</wa-button>
+            <wa-checkbox @change="setRound($event.target.checked)">Round 2</wa-checkbox>
             <wa-checkbox :checked="isTeamMode" @change="setScoreboardMode($event.target.checked)">Team mode</wa-checkbox>
         </div>
         <div v-if="activeAnswer!==''">

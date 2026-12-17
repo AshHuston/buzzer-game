@@ -3,7 +3,7 @@
     <div class="gameboardContainer">
         <gameboard
             v-if="game.round1.categories && !showRound2"
-            :categories="game.round2.categories"
+            :categories="game.round1.categories"
             @set-answer="onAnswerChange"
         />
         <gameboard

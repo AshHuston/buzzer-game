@@ -85,7 +85,7 @@ const imageSrc = computed(() => {
   align-items: center;
   justify-content: center;
   width: 13vw;
-  aspect-ratio: 1.8;
+  aspect-ratio: 1.7;
   background-color: #4a90e2;
   color: white;
   border: 2px solid #333;
