@@ -26,7 +26,7 @@
             "value": 400
           },
           {
-            "question": "According to the myth, what was the fate of Narcissus?",
+            "question": "STEALABLE: According to the myth, what was the fate of Narcissus?",
             "answer": "He saw his reflection in a riverbank and was so enraptured in his own beauty that he could not move to eat or sleep so he wasted away.",
             "value": 500
           }
@@ -36,7 +36,7 @@
         "name": "Beakers and stuff",
         "questions": [
           {
-            "question": "How many elements are on the periodic table?",
+            "question": "STEALABLE: How many elements are on the periodic table?",
             "answer": "118",
             "value": 100
           },
@@ -71,7 +71,7 @@
             "value": 100
           },
           {
-            "question": "What year did Zach Taylor become the head coach of the CIncinnati Bengals?",
+            "question": "STEALABLE: What year did Zach Taylor become the head coach of the CIncinnati Bengals?",
             "answer": "2019",
             "value": 200
           },
@@ -81,12 +81,12 @@
             "value": 300
           },
           {
-            "question": "What are the jersey numbers of: Joe Burrow, Chase Brown, Jamarr Chase, Tee Higgins, and Evan McPherson?",
+            "question": "STEALABLE: What are the jersey numbers of: Joe Burrow, Chase Brown, Jamarr Chase, Tee Higgins, and Evan McPherson?",
             "answer": "9, 30, 1, 5, 2",
             "value": 400
           },
           {
-            "question": "The Bengals have played in 3 Super Bowls. Who were the starting Quarterbacks at each?",
+            "question": "STEALABLE: The Bengals have played in 3 Super Bowls. Who were the starting Quarterbacks at each?",
             "answer": "SB-XVI Ken Anderson. SB-XXIII Boomer Esiason. SB-LVI Joe Burrow",
             "value": 500
           }
@@ -101,8 +101,8 @@
             "value": 100
           },
           {
-            "question": "\"All I Want for Christmas is You\" by Miriah Carey makes her and estimated how much every year in royalties?",
-            "answer": "2.5-3.3 Million dollars",
+            "question": "STEALABLE: \"All I Want for Christmas is You\" by Miriah Carey makes her and estimated how much every year in royalties?",
+            "answer": "~2.9 Million dollars on average",
             "value": 200
           },
           {
@@ -240,12 +240,12 @@
             "value": 300
           },
           {
-            "question": "What percentage (within 10%) of the world's fresh water is stored in Antarctica's ice sheet?",
+            "question": "STEALABLE(exact): What percentage (within 10%) of the world's fresh water is stored in Antarctica's ice sheet?",
             "answer": "70%",
             "value": 400
           },
           {
-            "question": "What is the regulation operating temperature for a commercial walk in freezer?",
+            "question": "STEALABLE: What is the regulation operating temperature range for a commercial walk in freezer?",
             "answer": "-10f to 0f",
             "value": 500
           }
@@ -270,7 +270,7 @@
             "value": 300
           },
           {
-            "question": "In the year of 2026, which clinician had the most scheduled appointments?",
+            "question": "STEALABLE(# of appts): In the year of 2026, which clinician had the most scheduled appointments?",
             "answer": "Bailey. (# here)",
             "value": 400
           },
@@ -300,13 +300,13 @@
             "value": 300
           },
           {
-            "question": "In the original book(1957) how long had the Grinch been hating Christmas/the whos?",
+            "question": "STEALABLE: In the original book(1957) how long had the Grinch been hating Christmas/the whos?",
             "answer": "53 years",
             "value": 400
           },
           {
             "question": "What is the fifth line of The Night Before Christmas? (A.K.A. \"A Visit From St. Nicholas\")",
-            "answer": "\"When out on the lawn there arose such a clatter, I sprang from my bed to see what was the matterr.\"",
+            "answer": "\"When out on the lawn there arose such a clatter, I sprang from my bed to see what was the matter.\"",
             "value": 500
           }
         ]
