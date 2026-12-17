@@ -80,7 +80,7 @@ import gameboardpanel from '@/components/GameBoardPanel.vue';
 import { io } from 'socket.io-client'
 import { onMounted, ref, computed, onBeforeUnmount } from 'vue';
 import { useRoute } from 'vue-router'
-import game from '@/assets/tuckerGame.json'
+import game from '@/assets/icsHolidayGame.json'
 
 const route = useRoute()
 

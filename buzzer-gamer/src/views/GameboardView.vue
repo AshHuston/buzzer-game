@@ -3,7 +3,7 @@
     <div class="gameboardContainer">
         <gameboard
             v-if="game.round1.categories && !showRound2"
-            :categories="game.round1.categories"
+            :categories="game.round2.categories"
             @set-answer="onAnswerChange"
         />
         <gameboard
@@ -70,7 +70,7 @@ import Gameboard from '@/components/GameBoard.vue';
 import { io } from 'socket.io-client'
 import { onMounted, ref, computed, onBeforeUnmount } from 'vue';
 import { useRoute } from 'vue-router'
-import game from '@/assets/tuckerGame.json'
+import game from '@/assets/icsHolidayGame.json'
 
 const route = useRoute()
 

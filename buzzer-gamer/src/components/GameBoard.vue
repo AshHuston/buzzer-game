@@ -13,6 +13,7 @@
         <QuestionTile
           v-for="(question, qIndex) in category.questions"
           :key="qIndex"
+          :image="question.image ?? null"
           :question="question.question"
           :answer="question.answer"
           :value="question.value"

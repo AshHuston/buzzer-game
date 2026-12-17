@@ -13,6 +13,7 @@
     style="--width: 55vw;"
   >
     <wa-button slot="footer" @click="showAnswer=true">Show Answer</wa-button>
+    <img v-if="imageSrc" :src="imageSrc" class="card-image" />
     <h1>
       <span v-for="(char, index) in question" :key="index">
         <span v-if="char === '♦' || char === '♥'" class="red-text">{{ char }}</span>
@@ -26,7 +27,7 @@
 </template>
 
 <script setup>
-import { ref } from 'vue'
+import { ref, computed } from 'vue'
 
 const dialogRef = ref()
 
@@ -47,6 +48,11 @@ const props = defineProps({
     type: String,
     required: true
   },
+  image: {
+    type: String,
+    required: false,
+    default: ''
+  },
   answer: {
     type: String,
     required: true
@@ -59,6 +65,17 @@ const props = defineProps({
 
 const modalWasOpened = ref(props.opened)
 const showAnswer = ref(false)
+
+const images = import.meta.glob('@/assets/images/*', {
+  eager: true,
+  import: 'default'
+})
+
+const imageSrc = computed(() => {
+  if (!props.image) return null
+
+  return images[`/src/assets/images/${props.image}`]
+})
 </script>
 
 <style scoped>

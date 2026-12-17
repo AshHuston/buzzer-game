@@ -1,0 +1,376 @@
+
+{
+  "round1": {
+    "categories": [
+      {
+        "name": "It's all Greek to me",
+        "questions": [
+          {
+            "question": "In what city is the Parthenon located?",
+            "answer": "Athens, Greece",
+            "value": 100
+          },
+          {
+            "question": "What dip is made from strained yogurt, grated cucumber, garlic, olive oil, and dill or mint?",
+            "answer": "Tzatziki",
+            "value": 200
+          },
+          {
+            "question": "Agape, Eros, Philia, Storge, and others are Greek words that can be translated to what English word?",
+            "answer": "Love",
+            "value": 300
+          },
+          {
+            "question": "Which Greek god's icons include a lyre, laurel wreath, bow and arrow?",
+            "answer": "Apollo",
+            "value": 400
+          },
+          {
+            "question": "According to the myth, what was the fate of Narcissus?",
+            "answer": "He saw his reflection in a riverbank and was so enraptured in his own beauty that he could not move to eat or sleep so he wasted away.",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "name": "Beakers and stuff",
+        "questions": [
+          {
+            "question": "How many elements are on the periodic table?",
+            "answer": "118",
+            "value": 100
+          },
+          {
+            "question": "Bronze is an alloy consisting primarily of what two elements?",
+            "answer": "Tin and Copper",
+            "value": 200
+          },
+          {
+            "question": "How many bones do Sharks have?",
+            "answer": "ZERO",
+            "value": 300
+          },
+          {
+            "question": "What inorganic molecule is produced by lightning?",
+            "answer": "Ozone",
+            "value": 400
+          },
+          {
+            "question": "What is the rarest blood type?",
+            "answer": "AB-",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "name": "WHO DEY!",
+        "questions": [
+          {
+            "question": "Who was the original coach and owner of the Cincinnati Bengals?",
+            "answer": "Paul Brown",
+            "value": 100
+          },
+          {
+            "question": "What year did Zach Taylor become the head coach of the CIncinnati Bengals?",
+            "answer": "2019",
+            "value": 200
+          },
+          {
+            "question": "What was the name of the stadium that the Bengals shared with the Reds for 3 decades?",
+            "answer": "Riverfront Stadium",
+            "value": 300
+          },
+          {
+            "question": "What are the jersey numbers of: Joe Burrow, Chase Brown, Jamarr Chase, Tee Higgins, and Evan McPherson?",
+            "answer": "9, 30, 1, 5, 2",
+            "value": 400
+          },
+          {
+            "question": "The Bengals have played in 3 Super Bowls. Who were the starting Quarterbacks at each?",
+            "answer": "SB-XVI Ken Anderson. SB-XXIII Boomer Esiason. SB-LVI Joe Burrow",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "name": "Christmas Songs",
+        "questions": [
+          {
+            "question": "In December 1965, the first song was broadcast from space. What song was it?",
+            "answer": "Jingle Bells",
+            "value": 100
+          },
+          {
+            "question": "\"All I Want for Christmas is You\" by Miriah Carey makes her and estimated how much every year in royalties?",
+            "answer": "2.5-3.3 Million dollars",
+            "value": 200
+          },
+          {
+            "question": "What was the first Christmas song to ever mention Santa Claus?",
+            "answer": "Up on the Housetop",
+            "value": 300
+          },
+          {
+            "question": "In The Twelve Days of Christmas, what did my true love send to me on the sixth day?",
+            "answer": "Six Geese A-Laying",
+            "value": 400
+          },
+          {
+            "question": "What carol begins with \"Come they told me\"?",
+            "answer": "The Little Drummer Boy",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "name": "Christmas Movies",
+        "questions": [
+          {
+            "question": "What is the Grinch's dog's name?",
+            "answer": "Max",
+            "value": 100
+          },
+          {
+            "question": "In The Nightmare Before Christmas, what serves as the mayor's bow tie?",
+            "answer": "A spider",
+            "value": 200
+          },
+          {
+            "question": "What kind of toy does Buddy the Elf dislike?",
+            "answer": "The Jack-in-the-box",
+            "value": 300
+          },
+          {
+            "question": "In A Christmas Story, what word does Ralphie say to earn his punishment of cleaning his mouth out with soap?",
+            "answer": "\"Fudge. Only he didn't say 'fudge'.\"",
+            "value": 400
+          },
+          {
+            "question": "Name 6 of Kevin McCallister's traps that the Wet Bandits fell victim to.",
+            "answer": "(list traps)",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "name": "Grab Bag",
+        "questions": [
+          {
+            "question": "Which country produces the most Coffee in the world?",
+            "answer": "Brazil",
+            "value": 100
+          },
+          {
+            "question": "Which email service is owned by Microsoft?",
+            "answer": "Hotmail",
+            "value": 200
+          },
+          {
+            "question": "What language has the most words?",
+            "answer": "English",
+            "value": 300
+          },
+          {
+            "question": "Zurich is the largest city in what country?",
+            "answer": "Switzerland",
+            "value": 400
+          },
+          {
+            "question": "Which Mammal doesn't have vocal cords?",
+            "answer": "Giraffe",
+            "value": 500
+          }
+        ]
+      }
+    ]
+  },
+  "round2": {
+    "categories": [
+      {
+        "name": "Pasta shapes",
+        "questions": [
+          {
+            "question": "What is this pasta?",
+            "image": "Rigatoni.webp",
+            "answer": "Rigatoni",
+            "value": 100
+          },
+          {
+            "question": "What is this pasta?",
+            "image": "Rotini.webp",
+            "answer": "Fucili/rotini",
+            "value": 200
+          },
+          {
+            "question": "What is this pasta?",
+            "image": "Cavatapi.webp",
+            "answer": "Cavatapi",
+            "value": 300
+          },
+          {
+            "question": "What is this pasta?",
+            "image": "Pappardelle.webp",
+            "answer": "Pappardelle",
+            "value": 400
+          },
+          {
+            "question": "What is this pasta?",
+            "image": "Orecchietti.webp",
+            "answer": "Orecchietti",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "name": "Cold Places",
+        "questions": [
+          {
+            "question": "What is the world's largest island?",
+            "answer": "Greenland",
+            "value": 100
+          },
+          {
+            "question": "In the fall and winter, Alaska hosts the worlds largest group of what flying animal?",
+            "answer": "The Bald Eagle",
+            "value": 200
+          },
+          {
+            "question": "Which two countries share a border which runs direcly accross Mt. Everest's summit?",
+            "answer": "China and Nepal",
+            "value": 300
+          },
+          {
+            "question": "What percentage (within 10%) of the world's fresh water is stored in Antarctica's ice sheet?",
+            "answer": "70%",
+            "value": 400
+          },
+          {
+            "question": "What is the regulation operating temperature for a commercial walk in freezer?",
+            "answer": "-10f to 0f",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "name": "ICS",
+        "questions": [
+          {
+            "question": "On which page of the ICS website contains the telehealth links for all the therapists?",
+            "answer": "\"Icounseling\" or \"Internet Counseling\"",
+            "value": 100
+          },
+          {
+            "question": "In what year did Craig Dobson start working at ICS?",
+            "answer": "2024",
+            "value": 200
+          },
+          {
+            "question": "How many different forms are there in the Intake packet for new clients?",
+            "answer": "Five",
+            "value": 300
+          },
+          {
+            "question": "In the year of 2026, which clinician had the most scheduled appointments?",
+            "answer": "Bailey. (# here)",
+            "value": 400
+          },
+          {
+            "question": "How many people were on the ICS team when it started in 2015?",
+            "answer": "Three (Crystal, two interns)",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "name": "Christmas Stories",
+        "questions": [
+          {
+            "question": "Due to his birth defect, what was Rudolph excluded from?",
+            "answer": "Reindeer games",
+            "value": 100
+          },
+          {
+            "question": "What is the name of Ebenezer Scrooge's deceased business partner?",
+            "answer": "Jacob Marley",
+            "value": 200
+          },
+          {
+            "question": "In a Muppets Christmas Carol, how many ghosts visit Scrooge?",
+            "answer": "5. Past, Present, Yet-to-come, and both Marley brothers.",
+            "value": 300
+          },
+          {
+            "question": "In the original book(1957) how long had the Grinch been hating Christmas/the whos?",
+            "answer": "53 years",
+            "value": 400
+          },
+          {
+            "question": "What is the fifth line of The Night Before Christmas? (A.K.A. \"A Visit From St. Nicholas\")",
+            "answer": "\"When out on the lawn there arose such a clatter, I sprang from my bed to see what was the matterr.\"",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "name": "Christmas (general)",
+        "questions": [
+          {
+            "question": "Which Hollywood actor played six differnet roles in The Polar Express?",
+            "answer": "Tom Hanks",
+            "value": 100
+          },
+          {
+            "question": "Which company started to feature the modern-looking Santa in its ads in the 1930s?",
+            "answer": "Cocacola",
+            "value": 200
+          },
+          {
+            "question": "What popular Christmas song was actually meant for Thanksgiving?",
+            "answer": "Jingle Bells",
+            "value": 300
+          },
+          {
+            "question": "Which country started the tradition of decorating Christmas trees?",
+            "answer": "Germany",
+            "value": 400
+          },
+          {
+            "question": "In 1870, which U.S. president signed a bill into law, making Christmas a federal holiday?",
+            "answer": "Ulysses S. Grant. (Local!)",
+            "value": 500
+          }
+        ]
+      },
+      {
+        "name": "Disney",
+        "questions": [
+          {
+            "question": "In Cars, what is the name of the harvester that chases Mater and Lightning?",
+            "answer": "Frank",
+            "value": 100
+          },
+          {
+            "question": "In Tarzan, how many people are on the expedition?",
+            "answer": "3. Jane, her father, and Clayton.",
+            "value": 200
+          },
+          {
+            "question": "What is Nemo's mom's name",
+            "answer": "Coral",
+            "value": 300
+          },
+          {
+            "question": "In Hercules, what are the names of the 2 imps that serve as Hades' minions?",
+            "answer": "Pain and Panic",
+            "value": 400
+          },
+          {
+            "question": "In Tangled, what is the name of the pub that Flynn Rider takes Rapunzel to?",
+            "answer": "The Snuggly Duckling",
+            "value": 500
+          }
+        ]
+      }
+    ]
+  }
+}
