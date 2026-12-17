@@ -1,8 +1,16 @@
 <template>
   <div class="wa-split page">
     <div class="gameboardContainer">
-      <gameboard v-if="game.round1.categories && !showRound2" :categories="game.round1.categories" />
-      <gameboard v-if="game.round2.categories && showRound2" :categories="game.round2.categories" />
+        <gameboard
+            v-if="game.round1.categories && !showRound2"
+            :categories="game.round1.categories"
+            @set-answer="onAnswerChange"
+        />
+        <gameboard
+            v-if="game.round2.categories && showRound2"
+            :categories="game.round2.categories"
+            @set-answer="onAnswerChange"
+        />
     </div>
     <div class="wa-stack wa-gap-m sidebar">
         <div class="wa-cluster">
@@ -90,6 +98,11 @@ socket.on("playersUpdated", (playerList) => {players.value = playerList})
 socket.on("teamsUpdated", (teamsList) => {teams.value = teamsList})
 socket.on("applyScoreboardMode", (setToTeamMode) => {isTeamMode.value = setToTeamMode})
 socket.on("applyRound2Mode", (isRound2) => {showRound2.value = isRound2; console.log(isRound2)})
+
+function onAnswerChange(answer){
+  socket.emit('changeActiveAnswer', { answer: answer, gameCode: gameCode.value })
+  console.log('page', answer)
+}
 
 onMounted(() => {
   gameCode.value = gameCode.value == '' ? randomCode() : gameCode.value.toUpperCase()
