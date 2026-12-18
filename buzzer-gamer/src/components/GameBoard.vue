@@ -50,7 +50,7 @@ function setCurrentAnswer(answer) {
   align-items: center;
   justify-content: center;
   width: 13vw;
-  aspect-ratio: 1.4;
+  height: 13vh;
   background-color: #4a90e2;
   color: white;
   border: 2px solid #333;

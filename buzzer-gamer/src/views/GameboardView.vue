@@ -65,9 +65,9 @@
   </div>
   <wa-dialog
     label="Rules"
+    class='rules-dialog'
     light-dismiss
     :open="showRules"
-    style="--width: 100vw; font-size: large;"
   >
     <p v-for="line in rules">- {{ line }}</p>
   </wa-dialog>
@@ -81,7 +81,7 @@ import { useRoute } from 'vue-router'
 import game from '@/assets/icsHolidayGame.json'
 
 const rules = [
-    "Your table is your team. Decide a name. Use that name when you join the game. Minimum one buzzer.",
+    "Your table is your team. Decide a team name. Use that name when you join the game. Minimum one buzzer.",
     "If your team buzzes, you will be required to answer if earlier teams do not answer correctly.",
     "If you answer wrong, you will lose points equal to the question value.",
     "\"STEALABLE\" questions can be stolen if you give a more precise answer.",
@@ -222,5 +222,14 @@ wa-checkbox::part(label) {
 
 .name {
     font-size: 1.75rem;
+}
+
+.rules-dialog {
+    --width: 85vw; font-size: 3vh;
+}
+
+.rules-dialog::part(title) {
+    font-size: 4vh;
+    padding-top: 1rem;
 }
 </style>

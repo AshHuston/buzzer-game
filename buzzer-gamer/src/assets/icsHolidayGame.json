@@ -145,8 +145,8 @@
             "value": 400
           },
           {
-            "question": "Name 6 of Kevin McCallister's traps that the Wet Bandits fell victim to.",
-            "answer": "(list traps)",
+            "question": "Name 6 of Kevin McCallister's traps that the Wet Bandits fell victim to. (First movie only.)",
+            "answer": "BB gun, ice-steps, door knob, falling iron, tar-nail stairs, ornaments, blow torch, plastic wrap glue, feathers, hot wheels, paint can, tripwire, Spider, ropt to treehouse",
             "value": 500
           }
         ]
